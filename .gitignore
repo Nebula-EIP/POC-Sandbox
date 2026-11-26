@@ -1,0 +1,6 @@
+# Compiled test binaries and local nsjail build artifacts
+build/
+.bin/
+*.o
+*.out
+*.log
